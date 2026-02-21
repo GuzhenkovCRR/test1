@@ -1,0 +1,398 @@
+/* ================== БАЗОВЫЕ НАСТРОЙКИ ================== */
+/* ДЕТИ МОГУТ ПОМЕНЯТЬ: только цвета в блоке "ЦВЕТА ТЕМЫ" ниже */
+
+:root {
+    /* ===== ЦВЕТА ТЕМЫ (МОЖНО МЕНЯТЬ) ===== */
+    --bg-main: #05070a;
+    /* фон всей страницы */
+    --bg-card: #151820;
+    /* фон "карточек"/блоков */
+    --accent: #f5b400;
+    /* главный акцентный цвет (кнопки, обводка) */
+    --accent-soft: #f5b40033;
+    /* мягкое свечение/подсветка */
+    --text-main: #ffffff;
+    /* основной текст */
+    --text-muted: #b0b3c0;
+    /* второстепенный текст */
+    --border-soft: #2a2e3a;
+    /* мягкие границы/линии */
+    --danger: #e74c3c;
+    /* цвет ошибок/крестика (можно не менять) */
+}
+
+/* Общий сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+    background: radial-gradient(circle at top, #141824 0%, #05070a 60%);
+    color: var(--text-main);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Центровка общего контейнера */
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ================== ШАПКА И ГЛАВНЫЙ БЛОК ================== */
+
+.header {
+    background: linear-gradient(135deg, #1f2330 0%, #10131b 60%);
+    border-radius: 20px 20px 0 0;
+    padding: 32px 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    align-items: center;
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+/* Логотип / название сайта */
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--text-main);
+}
+
+/* Верхнее меню */
+.nav {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.nav a:hover {
+    color: var(--accent);
+}
+
+/* Главный блок (hero) */
+.hero {
+    background: #10131b;
+    padding: 40px;
+    border-radius: 0 0 20px 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 32px;
+    align-items: center;
+    box-shadow:
+        0 40px 80px rgba(0, 0, 0, 0.8),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+    margin-bottom: 40px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+/* Правая колонка (для фото/картинки) — просто выравнивание */
+.hero img,
+.hero-picture {
+    width: 100%;
+    max-width: 260px;
+    justify-self: end;
+}
+
+/* ================== КНОПКИ ================== */
+/* ДЕТИ МОГУТ ПОМЕНЯТЬ: фон кнопки и цвет текста */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 28px;
+    font-size: 15px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    background: var(--accent);
+    color: #181818;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.6),
+        0 0 18px var(--accent-soft);
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow:
+        0 16px 30px rgba(0, 0, 0, 0.8),
+        0 0 24px var(--accent-soft);
+    background: #ffce3b;
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow:
+        0 10px 18px rgba(0, 0, 0, 0.6),
+        0 0 12px var(--accent-soft);
+}
+
+/* Вариант опасной кнопки (для сброса) */
+.btn-danger {
+    background: var(--danger);
+    color: #fff;
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.6),
+        0 0 18px rgba(231, 76, 60, 0.3);
+}
+
+.btn-danger:hover {
+    background: #ff6b5a;
+}
+
+/* ================== БЛОК "О ПРОЕКТЕ" ================== */
+
+.about {
+    background: #10131b;
+    border-radius: 20px;
+    padding: 32px 40px;
+    margin-bottom: 32px;
+    box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.about h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+/* ДЕТИ МОГУТ МЕНЯТЬ: только текст внутри <p> в HTML */
+.about p {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.about ul {
+    list-style: none;
+}
+
+.about li {
+    position: relative;
+    padding-left: 26px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: var(--text-main);
+}
+
+.about li::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    left: 4px;
+    top: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent-soft);
+}
+
+/* ================== СЧЕТЧИК ================== */
+
+.counter {
+    background: #10131b;
+    border-radius: 20px;
+    padding: 32px 40px 36px;
+    margin-bottom: 32px;
+    box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+    text-align: center;
+}
+
+.counter h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.counter-display {
+    margin: 20px auto 24px;
+    width: 180px;
+    height: 90px;
+    border-radius: 18px;
+    background: radial-gradient(circle at top, #262a38 0%, #11141e 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 44px;
+    font-weight: 700;
+    color: var(--accent);
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.8),
+        0 0 30px var(--accent-soft);
+}
+
+/* Кнопки счетчика */
+.counter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* ================== ФУТЕР / ФОРМА ПРИВЕТСТВИЯ ================== */
+
+.footer {
+    background: #10131b;
+    border-radius: 20px;
+    padding: 32px 40px 40px;
+    margin-bottom: 40px;
+    box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.7),
+        0 0 0 1px rgba(255, 255, 255, 0.02);
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+/* Поле ввода имени */
+/* ДЕТИ МОГУТ ПОМЕНЯТЬ: только placeholder в HTML */
+.footer input {
+    padding: 12px 14px;
+    font-size: 15px;
+    border-radius: 999px;
+    border: 1px solid var(--border-soft);
+    background: #0b0e16;
+    color: var(--text-main);
+    width: 260px;
+    max-width: 100%;
+    margin: 0 10px 14px 0;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.footer input:focus {
+    border-color: var(--accent);
+    background: #111520;
+    box-shadow: 0 0 0 1px var(--accent-soft), 0 0 18px var(--accent-soft);
+}
+
+/* Сообщение-приветствие */
+.greeting {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: #0f1724;
+    border: 1px solid var(--accent-soft);
+    color: var(--accent);
+    font-size: 16px;
+}
+
+/* ================== СООБЩЕНИЯ / СОСТОЯНИЯ ================== */
+
+/* Сообщение в hero */
+.message {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #0f1724;
+    border: 1px solid var(--accent-soft);
+    color: var(--accent);
+}
+
+/* Используется JS-классами .hidden / .show */
+.hidden {
+    display: none !important;
+}
+
+.message.show,
+.greeting.show {
+    display: block;
+}
+
+/* ================== АДАПТИВНОСТЬ ================== */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .hero img,
+    .hero-picture {
+        justify-self: center;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .header,
+    .hero,
+    .about,
+    .counter,
+    .footer {
+        padding: 22px 18px;
+        border-radius: 16px;
+    }
+
+    .counter-display {
+        width: 150px;
+        height: 80px;
+        font-size: 36px;
+    }
+
+    .counter-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .footer input {
+        width: 100%;
+        margin-right: 0;
+    }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ПОМЕНЯТЬ НАЗВАНИЕ ВКЛАДКИ БРАУЗЕРА -->
+  <title>Мой первый сайт</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- ШАПКА САЙТА -->
+    <header class="header">
+      <!-- ПОМЕНЯТЬ НАЗВАНИЕ САЙТА/ЛОГОТИП -->
+      <h1 class="logo">МОЙ САЙТ</h1>
+
+      <!-- ПЕРЕПИСАТЬ ТЕКСТ ССЫЛОК МЕНЮ ПОД СЕБЯ -->
+      <nav class="nav">
+        <a href="#about">О мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+    <section class="hero">
+      <!-- ПОМЕНЯТЬ ЗАГОЛОВОК -->
+      <h2>Привет! Я учусь писать код</h2>
+
+      <!-- ПОМЕНЯТЬ ОПИСАНИЕ ПОД ЗАГОЛОВКОМ -->
+      <p>Это мой первый сайт, созданный на HTML, CSS и JavaScript</p>
+
+      <!-- КНОПКИ МОЖНО ОСТАВИТЬ, НО ТОЖЕ МОЖНО ПОМЕНЯТЬ -->
+      <button class="btn" id="heroButton">Нажми на меня</button>
+
+      <!-- ПОМЕНЯТЬ ТЕКСТ СООБЩЕНИЯ -->
+      <div id="message" class="message hidden">
+        Молодец! Ты нажал на кнопку
+      </div>
+    </section>
+
+    <!-- БЛОК "О ПРОЕКТЕ / ОБО МНЕ" -->
+    <section class="about" id="about">
+      <!-- ИЗМЕНИТЬ ЗАГОЛОВОК (например: "Обо мне") -->
+      <h2>О проекте</h2>
+
+      <!-- НАПИСАТЬ 1–2 СВОИХ ПРЕДЛОЖЕНИЯ -->
+      <p>Здесь я рассказываю о том, что я создал. Этот сайт содержит:</p>
+
+      <!-- ЗАМЕНИТЬ ПУНКТЫ СПИСКА НА СВОИ (игры, хобби и т.п.) -->
+      <ul>
+        <li>Красивый дизайн на CSS</li>
+        <li>Интерактивные кнопки на JavaScript</li>
+        <li>Подсчет кликов</li>
+      </ul>
+    </section>
+
+    <!-- СЧЕТЧИК КЛИКОВ -->
+    <section class="counter" id="projects">
+      <h2>Счетчик кликов</h2>
+      <div class="counter-display">
+        <span id="count">0</span>
+      </div>
+      <div class="counter-buttons">
+        <button class="btn" id="plusBtn">Плюс</button>
+        <button class="btn btn-danger" id="resetBtn">Сброс</button>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ / ФОРМА ПРИВЕТСТВИЯ -->
+    <footer class="footer" id="contact">
+      <h2>Свяжись со мной</h2>
+      <input type="text" id="nameInput" placeholder="Введи свое имя">
+      <button class="btn" id="greetBtn">Поздравить</button>
+      <div id="greeting" class="greeting hidden"></div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
